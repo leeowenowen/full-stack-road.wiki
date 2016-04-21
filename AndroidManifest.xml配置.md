@@ -1,1 +1,0 @@
-AndroidManifest.xml配置
